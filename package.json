@@ -47,24 +47,11 @@
     "uni-helper.uni-app-schemas-vscode",
     "uni-helper.uni-app-snippets-vscode",
     "uni-helper.uni-cloud-snippets-vscode",
-    "uni-helper.uni-highlight-vscode",
-    "uni-helper.uni-ui-snippets-vscode"
+    "uni-helper.uni-highlight-vscode"
   ],
   "packageManager": "npm@12.2.1",
   "engines": {
     "vscode": "^1.40.0"
-  },
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "26",
-      "onFail": "warn"
-    },
-    "packageManager": {
-      "name": "npm",
-      "version": "12.2.1",
-      "onFail": "warn"
-    }
   },
   "icon": "logo.png",
   "sponsor": {

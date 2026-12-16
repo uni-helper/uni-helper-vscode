@@ -24,11 +24,10 @@
 
 本插件实际上是以下几个插件的扩展包。
 
-- [uni-app-schemas](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-schemas-vscode) - 校验 `uni-app` 中的 `androidPrivacy.json`、`pages.json` 和 `manifest.json` 格式，也可以直接在对应的文件中添加 `$schema` 来使用对应的 `schema` 文件
-- [uni-app-snippets](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-snippets-vscode) - 提供 `uni-app` 基本能力代码片段
-- [uni-cloud-snippets](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-cloud-snippets-vscode) - 提供 `uni-cloud` 基本能力代码片段
+- [uni-app-schemas](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-schemas-vscode) - 校验 `uni-app` 和 `uni-app x` 中的 `androidPrivacy.json`、`pages.json` 和 `manifest.json` 格式，也可以直接在对应的文件中添加 `$schema` 来使用对应的 `schema` 文件
+- [uni-app-snippets](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-snippets-vscode) - 提供 `uni-app` 基本能力代码片段，支持 `uni-app x` 的 `.uvue` 文件
+- [uni-cloud-snippets](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-cloud-snippets-vscode) - 提供 `uni-cloud` 基本能力代码片段，支持 `uni-app x` 的 `.uvue` 文件
 - [uni-highlight](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-highlight-vscode) - 在 `VSCode` 中对条件编译的代码注释部分提供了语法高亮
-- [uni-ui-snippets](https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-ui-snippets-vscode) - 提供 `uni-ui` 基本能力代码片段
 
 **插件和官方文档的冲突之处，请以官方文档为准。**
 
@@ -45,6 +44,12 @@
 以下是 `uni-app` 插件推荐，请视情况安装。
 
 - [create-uniapp-view](https://marketplace.visualstudio.com/items?itemName=mrmaoddxxaa.create-uniapp-view) - 快捷创建 `uni-app` 页面并添加到 `pages.json`，也可以快速创建 `uni-app` 组件
+
+### uni-app x
+
+以下是 `uni-app x` 插件推荐，请视情况安装。
+
+- [uni-app x 语言服务](https://marketplace.visualstudio.com/items?itemName=dcloud-ide.hbuilderx-language-services) - 为 `uni-app x` 项目提供 `.uvue` 文件的语法高亮、代码提示、校验和格式化
 
 ### vue
 
